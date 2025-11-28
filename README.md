@@ -1,2 +1,2 @@
-# Lol65---Keyboard-Case
+# Lol65-Keyboard-Case
 65% keyboard case
